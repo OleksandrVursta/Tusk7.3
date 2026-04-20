@@ -1,0 +1,82 @@
+body {
+    background-color: #0b0d17;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #4cc9f0;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.card {
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    background: #1a1a2e;
+    transition: filter 0.5s;
+}
+
+
+.shape-circle {
+    clip-path: circle(50% at 50% 50%);
+}
+
+.shape-triangle {
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.shape-hexagon {
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+.shape-star {
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.controls {
+    margin-top: 50px;
+}
+
+button {
+    padding: 15px 30px;
+    background: transparent;
+    border: 2px solid #4cc9f0;
+    color: #4cc9f0;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4cc9f0;
+    color: #0b0d17;
+    box-shadow: 0 0 20px #4cc9f0;
+}
+
+.glow {
+    filter: drop-shadow(0 0 15px #4cc9f0) brightness(1.2);
+}
